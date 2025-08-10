@@ -20,3 +20,6 @@ It allows users to select currencies, enter an amount, and get the converted val
 - **[FlagsAPI.com](https://flagsapi.com/)** for country flags
 
 ---
+## Live Demo
+Click here to view the live project--["https://rupalimulik.github.io/currency-converter/"]
+
